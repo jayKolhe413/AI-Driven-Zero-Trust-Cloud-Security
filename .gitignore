@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter (if you ever use)
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ========================
+# Project-specific ignores
+# ========================
+
+# Data files (large / generated)
+*.csv
+
+# Models (trained artifacts)
+models/
+*.pkl
+*.joblib
+*.h5
+
+# Outputs / results
+plots/
+results/
+
+# Temporary files
+*.tmp
+
+# ========================
+# Git internal safety
+# ========================
+.git/
