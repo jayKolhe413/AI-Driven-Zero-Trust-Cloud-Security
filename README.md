@@ -31,10 +31,20 @@ This research project proposes an AI-driven behavioural anomaly detection system
 - AWS EventBridge
 - AWS IAM
 
-## Research
+## Research Publication
 
-The project is based on the research paper:
+This project is based on our research work:
 
 **AI-Driven Behavioural Anomaly Detection in Zero Trust Cloud Security**
 
-The research investigates a decoupled two-layer anomaly detection architecture designed to balance detection accuracy with low-latency access verification.
+The research proposes a two-layer behavioural anomaly detection architecture combining real-time Isolation Forest scoring with asynchronous BiLSTM-based sequence classification to strengthen Zero Trust security in AWS environments.
+
+**Research Paper:** [Read the Full Research Paper (PDF)](research/AI_Driven_Zero_Trust_Cloud_Security.pdf)
+
+### Research Highlights
+
+- Two-layer behavioural anomaly detection architecture.
+- Real-time anomaly scoring using Isolation Forest.
+- BiLSTM-based sequential behavioural classification with per-user embeddings.
+- Dynamic AWS IAM policy enforcement using composite trust scores.
+- Experimental evaluation demonstrating improved anomaly detection performance.
